@@ -1,0 +1,95 @@
+{
+  "configVersion": 1,
+  "timestamp": 1773517306290,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/chunk-654QFKVQ.js",
+        "/chunk-6LX7WW2D.js",
+        "/chunk-AOOKWCIZ.js",
+        "/chunk-HIX4KU6N.js",
+        "/chunk-JX5N7AVA.js",
+        "/chunk-KRWCTITW.js",
+        "/chunk-Q64FFBLU.js",
+        "/chunk-VHMLEU23.js",
+        "/chunk-WAGWVWQC.js",
+        "/chunk-ZV4VS5C3.js",
+        "/index.html",
+        "/main-OS6ZHU4U.js",
+        "/manifest.webmanifest",
+        "/polyfills-FFHMD2TL.js",
+        "/styles-7AZFPWUU.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "api-chats",
+      "patterns": [
+        "\\/api\\/chats",
+        "\\/api\\/messages\\/.*"
+      ],
+      "strategy": "freshness",
+      "maxSize": 100,
+      "maxAge": 3600000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/chunk-654QFKVQ.js": "fce87e2892564450cafe684af8030d676433dc89",
+    "/chunk-6LX7WW2D.js": "d14411afd6d5fe0cae2c921c9a0ee9b043068f71",
+    "/chunk-AOOKWCIZ.js": "39199ab4e3700cc47d1ae9666031a26c4734ed41",
+    "/chunk-HIX4KU6N.js": "92d70afa3886b48fc0e0b9fc97e2b4443f9899c6",
+    "/chunk-JX5N7AVA.js": "f033bfe1fd527a299e1e0227c3d728ef85fe4828",
+    "/chunk-KRWCTITW.js": "c8aed25824bff46640c84113c389cc7160d7cd60",
+    "/chunk-Q64FFBLU.js": "8b05e9b4eeca7e3356c5ca37ebdc7b0f6429a23c",
+    "/chunk-VHMLEU23.js": "17b7752664d54a704e3d7c3c69c0424c602b8a54",
+    "/chunk-WAGWVWQC.js": "66ce3467193728388d6d40871cc44f9efad5876f",
+    "/chunk-ZV4VS5C3.js": "44bef36c3ffa0126e432d2d6c271859e60749bf6",
+    "/index.html": "c71f3c8c50905f11d5c406efc4cfe3a0cb4bbe2a",
+    "/main-OS6ZHU4U.js": "6ae8caa2c6fc05577d95cae6e9dbea6009fafee2",
+    "/manifest.webmanifest": "e0f8f2b5bc09d1f0e22a931a9bc960918fd63c72",
+    "/polyfills-FFHMD2TL.js": "f49b49a155bc7d192db62a4c15d0a612b460a667",
+    "/styles-7AZFPWUU.css": "74ee2a70910a0aa7276539f15c51a656f8d35be1"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}

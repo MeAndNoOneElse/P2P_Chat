@@ -1,0 +1,175 @@
+/* UM Chat Global Styles */
+
+/* ── CSS Theme Variables ────────────────────────────────────────── */
+:root, [data-theme="light"] {
+  --accent:       #3f51b5;
+  --accent-dark:  #303f9f;
+  --surface:      #ffffff;
+  --surface2:     #f0f2f5;
+  --surface3:     #e8eaf6;
+  --text:         #212121;
+  --text2:        #666666;
+  --border:       #e0e0e0;
+  --bubble-out:   #3f51b5;
+  --bubble-out-t: #ffffff;
+  --bubble-in:    #ffffff;
+  --bubble-in-t:  #222222;
+  --sidebar-bg:   #ffffff;
+  --header-bg:    #3f51b5;
+  --header-text:  #ffffff;
+  --chat-bg:      #f0f2f5;
+  --input-bg:     #ffffff;
+  --scrollbar:    #cccccc;
+}
+
+[data-theme="dark"] {
+  --accent:       #7c4dff;
+  --accent-dark:  #651fff;
+  --surface:      #1e1e2e;
+  --surface2:     #151525;
+  --surface3:     #2a2a3e;
+  --text:         #e0e0e0;
+  --text2:        #9e9e9e;
+  --border:       #333348;
+  --bubble-out:   #7c4dff;
+  --bubble-out-t: #ffffff;
+  --bubble-in:    #2a2a3e;
+  --bubble-in-t:  #e0e0e0;
+  --sidebar-bg:   #1e1e2e;
+  --header-bg:    #12121f;
+  --header-text:  #e0e0e0;
+  --chat-bg:      #151525;
+  --input-bg:     #1e1e2e;
+  --scrollbar:    #444460;
+}
+
+[data-theme="green"] {
+  --accent:       #2e7d32;
+  --accent-dark:  #1b5e20;
+  --surface:      #1b2e1b;
+  --surface2:     #122012;
+  --surface3:     #243324;
+  --text:         #c8e6c9;
+  --text2:        #81c784;
+  --border:       #2e4a2e;
+  --bubble-out:   #2e7d32;
+  --bubble-out-t: #ffffff;
+  --bubble-in:    #243324;
+  --bubble-in-t:  #c8e6c9;
+  --sidebar-bg:   #1b2e1b;
+  --header-bg:    #1b5e20;
+  --header-text:  #ffffff;
+  --chat-bg:      #122012;
+  --input-bg:     #1b2e1b;
+  --scrollbar:    #2e7d32;
+}
+
+/* Применяем переменные к body */
+body {
+  background-color: var(--chat-bg);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+  /* Предотвращаем авто-масштабирование шрифта на iOS */
+  -webkit-text-size-adjust: 100%;
+  /* Используем динамическую высоту на мобильных (учитывает адресную строку) */
+  height: -webkit-fill-available;
+}
+
+body {
+  height: 100%;
+  min-height: 100%;
+  min-height: -webkit-fill-available;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: #f0f2f5;
+  overflow: hidden;
+  /* Отключаем выделение текста на touch-устройствах в UI-элементах */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Корневой компонент занимает 100% высоты */
+app-root {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #ccc; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #aaa; }
+
+
+/* Utilities */
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.full-height {
+  height: 100%;
+}
+
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Message bubbles */
+.message-bubble {
+  max-width: 70%;
+  padding: 8px 12px;
+  border-radius: 18px;
+  word-break: break-word;
+
+  &.sent {
+    background: #3f51b5;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+  }
+
+  &.received {
+    background: white;
+    color: #333;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  }
+}
+
+/* Mobile first */
+@media (max-width: 768px) {
+  .sidenav-container {
+    flex-direction: column;
+  }
+}
+/* Force Input Colors */
+input, textarea, select, .mat-mdc-input-element {
+    color: var(--text) !important;
+    caret-color: var(--accent);
+  }
+
+  .mat-mdc-form-field-input-control.mat-mdc-form-field-input-control {
+     color: var(--text) !important;
+  }
